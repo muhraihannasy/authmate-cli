@@ -1,0 +1,55 @@
+{
+  "name": "authmate-cli",
+  "version": "1.2.0",
+  "description": "A beautiful CLI tool for automatic login management with browser automation",
+  "main": "index.js",
+  "bin": {
+    "authmate": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "login",
+    "automation",
+    "credentials",
+    "browser",
+    "puppeteer",
+    "password-manager",
+    "auto-login",
+    "web-automation"
+  ],
+  "author": "muhrayhannasy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muhrayhannasy/authmate-cli.git"
+  },
+  "homepage": "https://github.com/muhrayhannasy/authmate-cli#readme",
+  "bugs": {
+    "url": "https://github.com/muhrayhannasy/authmate-cli/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "browser.js",
+    "fast-login.js",
+    "database.js",
+    "utils.js",
+    "README.md"
+  ],
+  "dependencies": {
+    "commander": "^9.5.0",
+    "inquirer": "^8.2.6",
+    "sqlite3": "^5.1.6",
+    "puppeteer": "^22.15.0",
+    "chalk": "^4.1.2",
+    "figlet": "^1.7.0",
+    "ora": "^5.4.1",
+    "boxen": "^5.1.2"
+  }
+}
